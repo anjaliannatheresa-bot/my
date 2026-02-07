@@ -1,0 +1,24 @@
+<div class="result-page">
+  <div class="result-card">
+
+    <!-- PERFECT SCORE -->
+    <div *ngIf="score === 4">
+      <h1>OMG 4/4!!! 😭💖</h1>
+      <p>You are officially the BEST BOYFRIEND IN THE WORLD.</p>
+      <p>🎟 You have won a DATE COUPON!</p>
+
+      <button (click)="redeemDate()">
+        Redeem My Date 💌
+      </button>
+
+    </div>
+ <div *ngIf="score < 4">
+      <h1>Score: {{ score }} / 4</h1>
+      <p>Not bad, but you can do better! 😘</p>
+      <p>Try again to win a date coupon! 💌</p>
+
+      <button (click)="tryAgain()">
+        Try Again 🔄
+      </button>
+  </div>
+</div>

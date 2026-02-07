@@ -1,0 +1,95 @@
+/* Wrapper */
+.quiz-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffc1dc,#ffe6f0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Score */
+.score {
+  position: absolute;
+  top: 20px;
+  background: #f2f2f2;
+  padding: 10px 25px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Card */
+.quiz-card {
+  background: #ffffff;
+  width: 320px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  position: relative;
+}
+
+/* Question */
+.question {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Options */
+.option {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 14px;
+  border: none;
+  background: #ffc1dc;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.option:hover {
+  background: #ffc1dc;
+}
+
+/* POPUPS */
+.love-pop,
+.angry-pop {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px 30px;
+  border-radius: 15px;
+  font-size: 20px;
+  animation: fadeOut 2.5s ease forwards;
+  pointer-events: none;   /* ⭐ allows button clicks */
+}
+
+.love-pop {
+  background: #ffe6f0;
+  color: #d633b3;
+}
+
+.angry-pop {
+  background: #ffe6e6;
+  color: #b02a37;
+}
+
+/* Animation */
+@keyframes fadeOut {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

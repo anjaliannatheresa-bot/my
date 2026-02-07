@@ -1,20 +1,11 @@
-import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-import { RouterLink } from "@angular/router";
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-product',
-  imports: [ RouterLink],
+  standalone: true,
+  imports: [RouterModule],   // 👈 THIS FIXES IT
   templateUrl: './product.html',
-  styleUrl: './product.css',
+  styleUrls: ['./product.css']
 })
-export class Product {
-showImage = false;
-
-  ngOnInit() {
-    setTimeout(() => {
-      this.showImage = true;
-    }, 2000); // 2 seconds delay
-  }
-}
-
+export class Product {}

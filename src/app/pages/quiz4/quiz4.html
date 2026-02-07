@@ -1,0 +1,39 @@
+<div class="quiz-wrapper">
+
+  <div class="score">
+    Score: {{ score }} / 4
+  </div>
+
+  <div class="quiz-card">
+
+    <h2 class="question">
+     which is the song that i sung for your birthday?
+    </h2>
+
+ <!-- RIGHT -->
+    <button class="option" (click)="selectAnswer('Teddy')">
+      perfect by ed sheeran 🎶
+    </button>
+    <!-- WRONG -->
+    <button class="option" (click)="selectAnswer('Flowers')">
+      dandelions by ruth b 🎶
+    </button>
+
+  
+
+    <!-- LOVE POPUP -->
+    <div class="love-pop" *ngIf="showLove">
+      💖💖💖
+      <p>{{ message }}</p>
+    </div>
+
+    <!-- ANGRY POPUP -->
+    <div class="angry-pop" *ngIf="showAngry">
+      😡💔
+      <p>{{ message }}</p>
+    </div>
+
+  </div>
+</div>
+
+
